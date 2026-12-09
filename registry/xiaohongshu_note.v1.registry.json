@@ -1,0 +1,30 @@
+{
+  "schema_id": "ops/xiaohongshu_note",
+  "version": "v1",
+  "draft": "2020-12",
+  "schema_path": "schemas/ops/xiaohongshu_note.v1.json",
+  "module": "S5-OPS 运营辅助",
+  "depends_on": "S5-GW（模型网关与 AI 复核队列）",
+  "integration_mode": "stub-first（依赖条款：可先用接口桩或 mock；S5-GW 落地后按本条目接入注册表）",
+  "routing": {
+    "on_valid": "review_queue_only",
+    "direct_send": false,
+    "note": "校验通过的内容只进复核队列，不得直接对外发送"
+  },
+  "model_output_rules": {
+    "lint_issues": "system_written",
+    "note": "顶层 lint_issues 由复核系统写入，不属于模型输出",
+    "amount_computation": "forbidden",
+    "note_amount": "AI 不计算金额"
+  },
+  "supplementary_checks": [
+    {
+      "rule": "title_options 三项 hook_type 互不相同",
+      "owner": "checker（检查器补充校验）",
+      "reason": "draft 2020-12 无法在单 schema 内表达数组内取值互异",
+      "documented_in": "docs/field_description_table.md"
+    }
+  ],
+  "registered_at": "2026-12-09",
+  "registrant": "S5-OPS-019 交付"
+}

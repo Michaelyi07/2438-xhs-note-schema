@@ -1,0 +1,55 @@
+{
+  "title_options": [
+    {
+      "text": "露营风办公室长啥样",
+      "hook_type": "scene"
+    },
+    {
+      "text": "改造办公室的 4 步",
+      "hook_type": "number"
+    },
+    {
+      "text": "为什么工位也需要氛围",
+      "hook_type": "question"
+    }
+  ],
+  "body_points": [
+    {
+      "lead_emoji": null,
+      "text": "帐篷造型的会议角，坐垫随手一放就能开会。"
+    },
+    {
+      "lead_emoji": null,
+      "text": "挂毯与串灯把角落隔出松弛感。"
+    },
+    {
+      "lead_emoji": null,
+      "text": "绿植选耐阴品种，打理成本低。"
+    }
+  ],
+  "closing_cta": "想抄作业的话，把你的工位照片发评论区。",
+  "hashtags": [
+    "#工位改造",
+    "#办公室好物",
+    "#氛围感",
+    "#露营风",
+    "#桌面布置"
+  ],
+  "image_suggestions": [
+    {
+      "scene": "帐篷会议角",
+      "shot": "全景",
+      "note": "整体视角"
+    },
+    {
+      "scene": "串灯细节",
+      "shot": "细节",
+      "note": "夜拍"
+    },
+    {
+      "scene": "绿植角落",
+      "shot": "近景",
+      "note": "层次感"
+    }
+  ]
+}

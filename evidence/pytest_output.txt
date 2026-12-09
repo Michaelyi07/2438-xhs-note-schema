@@ -1,0 +1,31 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0 -- <repo-root>
+cachedir: .pytest_cache
+rootdir: <repo-root>
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 21 items
+
+tests/test_xhs_note_schema.py::test_schema_matches_draft_2020_12_metaschema PASSED [  4%]
+tests/test_xhs_note_schema.py::test_ac1_hashtag_with_space_fails PASSED  [  9%]
+tests/test_xhs_note_schema.py::test_ac1_eleven_hashtags_fail PASSED      [ 14%]
+tests/test_xhs_note_schema.py::test_ac2_shot_outside_vocabulary_fails PASSED [ 19%]
+tests/test_xhs_note_schema.py::test_ac2_shot_enum_is_exactly_four_verbatim_values PASSED [ 23%]
+tests/test_xhs_note_schema.py::test_ac3_valid_samples_pass[valid_01.json] PASSED [ 28%]
+tests/test_xhs_note_schema.py::test_ac3_valid_samples_pass[valid_02.json] PASSED [ 33%]
+tests/test_xhs_note_schema.py::test_ac3_valid_samples_pass[valid_03.json] PASSED [ 38%]
+tests/test_xhs_note_schema.py::test_ac3_valid_samples_pass[valid_04.json] PASSED [ 42%]
+tests/test_xhs_note_schema.py::test_ac3_valid_samples_pass[valid_05.json] PASSED [ 47%]
+tests/test_xhs_note_schema.py::test_ac3_invalid_samples_fail[invalid_01.json] PASSED [ 52%]
+tests/test_xhs_note_schema.py::test_ac3_invalid_samples_fail[invalid_02.json] PASSED [ 57%]
+tests/test_xhs_note_schema.py::test_ac3_invalid_samples_fail[invalid_03.json] PASSED [ 61%]
+tests/test_xhs_note_schema.py::test_ac3_invalid_samples_fail[invalid_04.json] PASSED [ 66%]
+tests/test_xhs_note_schema.py::test_ac3_invalid_samples_fail[invalid_05.json] PASSED [ 71%]
+tests/test_xhs_note_schema.py::test_ac3_sample_counts PASSED             [ 76%]
+tests/test_xhs_note_schema.py::test_checker_hook_type_distinct_on_valid_samples PASSED [ 80%]
+tests/test_xhs_note_schema.py::test_checker_hook_type_duplicate_caught_on_invalid_05 PASSED [ 85%]
+tests/test_xhs_note_schema.py::test_invalid_05_hook_types_duplicate PASSED [ 90%]
+tests/test_xhs_note_schema.py::test_all_objects_additional_properties_false PASSED [ 95%]
+tests/test_xhs_note_schema.py::test_registry_entry_consistent_with_schema PASSED [100%]
+
+============================= 21 passed in 0.54s ==============================

@@ -1,0 +1,55 @@
+{
+  "title_options": [
+    {
+      "text": "读书会怎么开场",
+      "hook_type": "question"
+    },
+    {
+      "text": "读书会筹备清单",
+      "hook_type": "number"
+    },
+    {
+      "text": "窗边的读书角落",
+      "hook_type": "scene"
+    }
+  ],
+  "body_points": [
+    {
+      "lead_emoji": "📚",
+      "text": "书架背景墙。"
+    },
+    {
+      "lead_emoji": null,
+      "text": "圆桌讨论布局。"
+    },
+    {
+      "lead_emoji": "☕",
+      "text": "咖啡机可用。"
+    }
+  ],
+  "closing_cta": "评论区投票下期书目。",
+  "hashtags": [
+    "#读书会",
+    "#城市夜读",
+    "#阅读打卡",
+    "#独立书店",
+    "#慢生活"
+  ],
+  "image_suggestions": [
+    {
+      "scene": "书架墙",
+      "shot": "中景",
+      "note": "层板细节"
+    },
+    {
+      "scene": "圆桌",
+      "shot": "近景",
+      "note": "书本摊开"
+    },
+    {
+      "scene": "咖啡",
+      "shot": "特写",
+      "note": "热气"
+    }
+  ]
+}

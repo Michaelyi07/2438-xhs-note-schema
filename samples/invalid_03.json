@@ -1,0 +1,50 @@
+{
+  "title_options": [
+    {
+      "text": "生日局去哪里办",
+      "hook_type": "question"
+    },
+    {
+      "text": "生日会细节清单",
+      "hook_type": "number"
+    },
+    {
+      "text": "灯串下的惊喜时刻",
+      "hook_type": "scene"
+    }
+  ],
+  "body_points": [
+    {
+      "lead_emoji": "🎉",
+      "text": "布置可自带。"
+    },
+    {
+      "lead_emoji": null,
+      "text": "蛋糕可自带冷藏。"
+    },
+    {
+      "lead_emoji": "🎵",
+      "text": "歌单自由点播。"
+    }
+  ],
+  "closing_cta": "评论区说主题。",
+  "hashtags": [
+    "#生日布置",
+    "#生日会",
+    "#聚会灵感",
+    "#仪式感",
+    "#场地攻略"
+  ],
+  "image_suggestions": [
+    {
+      "scene": "气球拱门",
+      "shot": "全景",
+      "note": "配色统一"
+    },
+    {
+      "scene": "蛋糕桌",
+      "shot": "特写",
+      "note": "点燃瞬间"
+    }
+  ]
+}

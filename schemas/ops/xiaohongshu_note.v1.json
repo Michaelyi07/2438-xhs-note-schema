@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.example.invalid/ops/xiaohongshu_note.v1.json",
+  "title": "xiaohongshu_note.v1",
+  "description": "会员空间平台 · 小红书笔记输出 Schema（draft 2020-12）。校验通过的内容只进复核队列，不得直接对外发送；顶层 lint_issues 由复核系统写入，不属于模型输出。AI 不计算金额。",
+  "type": "object",
+  "properties": {
+    "title_options": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "description": "标题候选，正好 3 项；三项 hook_type 互不相同由检查器补充校验（draft 2020-12 无法在单 schema 内表达，见字段说明表）。",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "maxLength": 20,
+            "description": "标题正文，≤20 字（按 Unicode 码点计）"
+          },
+          "hook_type": {
+            "type": "string",
+            "enum": ["question", "number", "scene"],
+            "description": "钩子类型：question=提问式，number=数字式，scene=场景式"
+          }
+        },
+        "required": ["text", "hook_type"],
+        "additionalProperties": false
+      }
+    },
+    "body_points": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 6,
+      "description": "正文分点，3–6 项",
+      "items": {
+        "type": "object",
+        "properties": {
+          "lead_emoji": {
+            "type": ["string", "null"],
+            "maxLength": 2,
+            "description": "分点前导 emoji，可空，≤2 字符（按 Unicode 码点计）"
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 200,
+            "description": "分点正文，≤200 字（按 Unicode 码点计）"
+          }
+        },
+        "required": ["lead_emoji", "text"],
+        "additionalProperties": false
+      }
+    },
+    "closing_cta": {
+      "type": "string",
+      "maxLength": 60,
+      "description": "结尾行动引导，≤60 字（按 Unicode 码点计）"
+    },
+    "hashtags": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 10,
+      "description": "话题标签，5–10 项，每项以 # 开头且不含空格与其他 #（越界字符计入长度上限）",
+      "items": {
+        "type": "string",
+        "pattern": "^#[^\\s#]{1,15}$"
+      }
+    },
+    "image_suggestions": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 6,
+      "description": "配图建议，3–6 项",
+      "items": {
+        "type": "object",
+        "properties": {
+          "scene": {
+            "type": "string",
+            "maxLength": 60,
+            "description": "画面场景描述，≤60 字"
+          },
+          "shot": {
+            "type": "string",
+            "enum": ["全景", "近景", "特写", "细节"],
+            "description": "镜头取值，4 种之一（逐字）"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 60,
+            "description": "拍摄备注，≤60 字"
+          }
+        },
+        "required": ["scene", "shot", "note"],
+        "additionalProperties": false
+      }
+    },
+    "lint_issues": {
+      "type": ["array", "null"],
+      "description": "复核系统写入的 lint 结果；该字段由系统写入，不属于模型输出",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": { "type": "string", "description": "问题代码" },
+          "message": { "type": "string", "description": "问题说明" }
+        },
+        "required": ["code", "message"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "title_options",
+    "body_points",
+    "closing_cta",
+    "hashtags",
+    "image_suggestions"
+  ],
+  "additionalProperties": false
+}

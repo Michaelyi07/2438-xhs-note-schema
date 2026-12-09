@@ -1,0 +1,55 @@
+{
+  "title_options": [
+    {
+      "text": "聚会场地怎么选",
+      "hook_type": "question"
+    },
+    {
+      "text": "3 个选场地要点",
+      "hook_type": "number"
+    },
+    {
+      "text": "院子里的一场聚会",
+      "hook_type": "scene"
+    }
+  ],
+  "body_points": [
+    {
+      "lead_emoji": "🌿",
+      "text": "绿植环绕的沙发区。"
+    },
+    {
+      "lead_emoji": null,
+      "text": "开放式厨房可自带食材。"
+    },
+    {
+      "lead_emoji": "🎬",
+      "text": "投影音响齐备。"
+    }
+  ],
+  "closing_cta": "评论区聊聊你的需求。",
+  "hashtags": [
+    "#聚会场地",
+    "#周末去 哪儿",
+    "#城市漫游",
+    "#小众打卡",
+    "#朋友聚会"
+  ],
+  "image_suggestions": [
+    {
+      "scene": "沙发区",
+      "shot": "全景",
+      "note": "横构图"
+    },
+    {
+      "scene": "厨房",
+      "shot": "特写",
+      "note": "质感"
+    },
+    {
+      "scene": "院子",
+      "shot": "近景",
+      "note": "暖色调"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title_options": [
+    {
+      "text": "团建怎么不冷场",
+      "hook_type": "question"
+    },
+    {
+      "text": "团建环节清单",
+      "hook_type": "number"
+    },
+    {
+      "text": "山顶营地的一天",
+      "hook_type": "scene"
+    }
+  ],
+  "body_points": [
+    {
+      "lead_emoji": "🧭",
+      "text": "破冰与分组。"
+    },
+    {
+      "lead_emoji": null,
+      "text": "动线与茶歇。"
+    },
+    {
+      "lead_emoji": "🏆",
+      "text": "复盘与颁奖。"
+    }
+  ],
+  "closing_cta": "评论区对动线。",
+  "hashtags": [
+    "#团建",
+    "#公司活动",
+    "#场地推荐",
+    "#团队氛围",
+    "#下午茶",
+    "#城市探店",
+    "#工作日快乐",
+    "#灵感角落",
+    "#效率工具",
+    "#周末",
+    "#户外"
+  ],
+  "image_suggestions": [
+    {
+      "scene": "营地全景",
+      "shot": "全景",
+      "note": "高位俯拍"
+    },
+    {
+      "scene": "篝火",
+      "shot": "近景",
+      "note": "夜拍"
+    },
+    {
+      "scene": "奖牌",
+      "shot": "特写",
+      "note": "反光"
+    }
+  ]
+}

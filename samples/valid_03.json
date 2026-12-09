@@ -1,0 +1,56 @@
+{
+  "title_options": [
+    {
+      "text": "生日局去哪里办",
+      "hook_type": "question"
+    },
+    {
+      "text": "一场生日会的 5 个细节",
+      "hook_type": "number"
+    },
+    {
+      "text": "气球拱门下的生日惊喜",
+      "hook_type": "scene"
+    }
+  ],
+  "body_points": [
+    {
+      "lead_emoji": "☝️",
+      "text": "布置清单先看这一条，气球与灯串可自带，也接受到场协助。"
+    },
+    {
+      "lead_emoji": "🎂",
+      "text": "甜品桌可自带蛋糕，冷藏柜提前预约。"
+    },
+    {
+      "lead_emoji": null,
+      "text": "音响可以放歌单，麦和支架都有。"
+    }
+  ],
+  "closing_cta": "生日局想怎么布置，评论区说说你的主题。",
+  "hashtags": [
+    "#生日布置",
+    "#生日会",
+    "#聚会灵感",
+    "#仪式感",
+    "#场地攻略",
+    "#朋友惊喜"
+  ],
+  "image_suggestions": [
+    {
+      "scene": "气球拱门正面",
+      "shot": "全景",
+      "note": "配色统一"
+    },
+    {
+      "scene": "蛋糕与甜品桌",
+      "shot": "特写",
+      "note": "蜡烛点燃瞬间"
+    },
+    {
+      "scene": "灯串下的合影区",
+      "shot": "近景",
+      "note": "人物居中"
+    }
+  ]
+}
